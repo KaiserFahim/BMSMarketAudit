@@ -1,0 +1,24 @@
+{
+  "name": "BMSMarketAudit",
+  "repo": "BMSMarketAudit",
+  "version": "1.2.0",
+  "live": true,
+  "artifact": "artifacts/BMSMarketAudit.jar",
+  "sha256": "35026254e092f005bb19ba6673b7a0b24ead16376b57660c7a688a46e57fb6f7",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/marketaudit/BMSMarketAudit",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\market_update_20261126\\BMSMarketAudit.java",
+      "sha256": "222921e9378f1cc1118aceeb98750cfcca2e6a3b8fc5f20a3c19e1c9b1e47f4a",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\blacksmith-brewing-shop-20261127\\BMSMarketAudit.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\market_update_20261126\\BMSMarketAudit.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

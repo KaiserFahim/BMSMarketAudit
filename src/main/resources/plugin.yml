@@ -1,0 +1,11 @@
+name: BMSMarketAudit
+version: 1.2.0
+main: bms.marketaudit.BMSMarketAudit
+api-version: '26.2'
+depend: [PixelProfiler, ItemsAdder]
+commands:
+  bmsmarketaudit:
+    description: Audit BMS market configuration
+permissions:
+  bmsmarket.admin:
+    default: op
